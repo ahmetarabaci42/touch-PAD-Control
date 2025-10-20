@@ -1,0 +1,9 @@
+[package]
+name = "touch_pad_control"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+evdev = "0.12"
+tokio = { version = "1.0", features = ["full"] }
+libc = "0.2"
